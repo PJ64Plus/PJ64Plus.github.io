@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PJ64+ is a free, open-source Nintendo 64 and 64DD emulator for Windows. A cover-art library shell built on the Project64 3.0.1 core.">
+  <meta name="theme-color" content="#0b0f13">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PJ64+">
+  <meta property="og:url" content="https://pj64plus.github.io/">
+  <meta property="og:title" content="PJ64+ — Your N64 collection, front and center">
+  <meta property="og:description" content="A free Nintendo 64 emulator for Windows with a modern cover-art library, instant search, play time stats and a dark interface.">
+  <meta property="og:image" content="https://pj64plus.github.io/assets/img/large_grid_box_cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pj64plus.github.io/">
+  <title>PJ64+ — Nintendo 64 emulator for Windows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Ambient background layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+
+  <!-- ==================== NAV ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav wrap">
+      <a class="brand" href="#top" aria-label="PJ64+ home">
+        <img src="assets/img/pj64plus.png" alt="PJ64+" class="brand-logo" width="160" height="40">
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-controls="nav-menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#impression">Impression</a></li>
+          <li><a class="nav-link" href="#features">Features</a></li>
+          <li><a class="nav-link" href="#details">Details</a></li>
+          <li><a class="nav-link" href="about:blank" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+        <a class="btn btn-primary btn-small" href="#download">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v2h14v-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          Free &amp; open source &middot; Windows
+        </p>
+
+        <h1 class="hero-title reveal">
+          Your N64 collection,
+          <span class="text-teal">front and center.</span>
+        </h1>
+
+        <p class="hero-lead reveal">
+          PJ64+ is a Nintendo 64 and 64DD emulator for Windows. It keeps the proven
+          <span class="text-soft">Project64</span> core and replaces the old ROM list
+          with a fast, cover-art library built for real collections.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#download">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v2h14v-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download v3.5.1
+          </a>
+          <a class="btn btn-ghost" href="#impression">
+            See it in action
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <div class="meta-item">
+            <span class="meta-value">Runs on</span>
+            <span class="meta-label">Project64 core 3.0.1</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="meta-item">
+            <span class="meta-value">N64 + 64DD</span>
+            <span class="meta-label">System support</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="meta-item">
+            <span class="meta-value">Win 10 / 11</span>
+            <span class="meta-label">32-bit, runs on 64-bit</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="screen-frame screen-frame-hero">
+          <div class="screen-bar">
+            <div class="screen-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="screen-title">PJ64+ &mdash; Library</span>
+            <span class="screen-badge">Large grid</span>
+          </div>
+          <div class="screen-media">
+            <img src="assets/img/large_grid_box_cover.jpg" alt="PJ64+ library showing a large grid of Nintendo 64 game box covers in a dark interface" width="1920" height="1005" fetchpriority="high" decoding="async">
+          </div>
+        </div>
+        <p class="screen-caption">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-2px"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          Screenshots are censored for copyright reasons.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== STRIP ==================== -->
+    <div class="strip" aria-label="Highlights">
+      <div class="strip-inner wrap">
+        <div class="strip-item"><span class="strip-dot" aria-hidden="true"></span>Cover-art library</div>
+        <div class="strip-item"><span class="strip-dot" aria-hidden="true"></span>Instant search</div>
+        <div class="strip-item"><span class="strip-dot" aria-hidden="true"></span>Play time &amp; stats</div>
+        <div class="strip-item"><span class="strip-dot" aria-hidden="true"></span>GLideN64 included</div>
+        <div class="strip-item"><span class="strip-dot" aria-hidden="true"></span>Portable &amp; installer</div>
+      </div>
+    </div>
+    <!-- ==================== IMPRESSION ==================== -->
+    <section class="section wrap" id="impression">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Impression</p>
+        <h2 class="section-title">One library. <span class="text-teal">Four ways to browse.</span></h2>
+        <p class="section-lead">Switch between grid and table, large or compact, box art or title art. Your view, your collection.</p>
+      </div>
+
+      <div class="showcase reveal">
+        <div class="showcase-tabs" role="tablist" aria-label="Library views">
+          <button class="showcase-tab active" role="tab" aria-selected="true" aria-controls="shot-panel" data-src="assets/img/small_grid_box_cover.jpg" data-alt="PJ64+ small grid view showing Nintendo 64 box covers" data-caption="Small grid &middot; Box covers" data-frame="Small grid">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.2" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.2" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.2" stroke="currentColor" stroke-width="1.5"/></svg>
+            Small grid
+          </button>
+          <button class="showcase-tab" role="tab" aria-selected="false" aria-controls="shot-panel" data-src="assets/img/small_grid_title_cover.jpg" data-alt="PJ64+ small grid view showing Nintendo 64 title screen covers" data-caption="Small grid &middot; Title covers" data-frame="Title covers">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M8 20h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Title covers
+          </button>
+          <button class="showcase-tab" role="tab" aria-selected="false" aria-controls="shot-panel" data-src="assets/img/large_grid_box_cover.jpg" data-alt="PJ64+ large grid view showing big Nintendo 64 box covers" data-caption="Large grid &middot; Box covers" data-frame="Large grid">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="8.5" height="8.5" rx="1.3" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="3" width="7" height="8.5" rx="1.3" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="14" width="8.5" height="7" rx="1.3" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.3" stroke="currentColor" stroke-width="1.5"/></svg>
+            Large grid
+          </button>
+          <button class="showcase-tab" role="tab" aria-selected="false" aria-controls="shot-panel" data-src="assets/img/table_box_cover.jpg" data-alt="PJ64+ table view listing games with play time, region and status columns" data-caption="Table view &middot; Box covers" data-frame="Table view">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16M9 4v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Table view
+          </button>
+        </div>
+
+        <div class="screen-frame showcase-frame" id="shot-panel" role="tabpanel">
+          <div class="screen-bar">
+            <div class="screen-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="screen-title">PJ64+ &mdash; Library</span>
+            <span class="screen-badge" id="shot-badge">Small grid</span>
+          </div>
+          <div class="screen-media showcase-media">
+            <img id="shot-image" src="assets/img/small_grid_box_cover.jpg" alt="PJ64+ small grid view showing Nintendo 64 box covers" width="1920" height="1032" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <p class="screen-caption showcase-caption" id="shot-caption">
+          <span class="caption-dot" aria-hidden="true"></span>
+          <span id="shot-caption-text">Small grid &middot; Box covers</span>
+          <span class="caption-sep" aria-hidden="true">&mdash;</span>
+          <span class="caption-muted">Screenshots are censored for copyright reasons.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURES ==================== -->
+    <section class="section section-soft" id="features">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Why PJ64+</p>
+          <h2 class="section-title">Built for the way you <span class="text-teal">actually play.</span></h2>
+          <p class="section-lead">Not a new core &mdash; a better front end. Everything you need to find a game and jump in, nothing in the way.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3 class="feature-title">A real library</h3>
+            <p class="feature-text">Grid and table views, two grid sizes, instant search across every field, and region filters for USA, Europe and Japan.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="4.5" width="13" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 8.5h5M7.5 12h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M18.5 8.5v9a2 2 0 0 1-2 2H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="feature-title">Cover art first</h3>
+            <p class="feature-text">Separate box and title art with forgiving filename matching, a clean placeholder when art is missing, and fast caching.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="feature-title">Play time &amp; stats</h3>
+            <p class="feature-text">Time is tracked per game automatically. Open a title to see totals, launch count and a history of your last 20 sessions.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4.5 6.2V11c0 4.7 3.2 7.9 7.5 9.5 4.3-1.6 7.5-4.8 7.5-9.5V6.2L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m9 12 2 2 4.5-4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-title">Proven core</h3>
+            <p class="feature-text">Project64 3.0.1 emulation, the full plugin system, save states, cheats and enhancements. GLideN64 ships as the default.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h10M4 12h7M4 17h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="m15 14 2 2 4-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-title">Fast to use</h3>
+            <p class="feature-text">Press <kbd>/</kbd> to search, <kbd>Enter</kbd> to play, star your favorites. Keyboard and gamepad navigation throughout the whole library.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v4M12 17v4M4.2 7.2l2.8 1.6M17 15.2l2.8 1.6M3 12h4M17 12h4M4.2 16.8 7 15.2M17 8.8l2.8-1.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3 class="feature-title">Drop-in friendly</h3>
+            <p class="feature-text">Same config, saves and plugin formats as Project64. Its own folder and installer identity, so it sits happily next to an existing setup.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== DETAILS / BENTO ==================== -->
+    <section class="section wrap" id="details">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>The details</p>
+        <h2 class="section-title">Small things, <span class="text-teal">done right.</span></h2>
+        <p class="section-lead">The difference is in the details you notice after the first launch.</p>
+      </div>
+
+      <div class="bento">
+        <article class="bento-card bento-wide reveal">
+          <div class="bento-visual bento-visual-shot">
+            <img src="assets/img/table_box_cover.jpg" alt="PJ64+ table view with play time, region and compatibility columns" loading="lazy" decoding="async">
+          </div>
+          <div class="bento-body">
+            <p class="card-tag">Library</p>
+            <h3 class="bento-title">Everything about a game, at a glance.</h3>
+            <p class="bento-text">Sort by play time, region, status or name. See compatibility at a glance, star a favorite without launching it, and keep your recently played list one click away.</p>
+          </div>
+        </article>
+
+        <article class="bento-card reveal">
+          <div class="bento-body">
+            <p class="card-tag">Search</p>
+            <h3 class="bento-title">Find it. Play it.</h3>
+            <p class="bento-text">Search matches title, file, region, ID, genre and more. Filter by <span class="pill">ALL</span> <span class="pill">USA</span> <span class="pill">EU</span> <span class="pill">JPN</span> and combine it with your search.</p>
+            <div class="search-demo" aria-hidden="true">
+              <div class="search-demo-bar">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="m16.5 16.5 3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span class="search-demo-text">mario kart</span>
+                <span class="search-demo-caret"></span>
+              </div>
+              <div class="search-demo-meta"><span class="text-teal">2</span> games found</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="bento-card reveal">
+          <div class="bento-body">
+            <p class="card-tag">Covers</p>
+            <h3 class="bento-title">Your art, your way.</h3>
+            <p class="bento-text">Drop PNGs into <code>box_covers</code> or <code>title_covers</code>. Filenames are matched forgivingly, and a built-in converter handles palette PNGs.</p>
+            <div class="cover-demo" aria-hidden="true">
+              <div class="cover-demo-box cover-demo-a"><span class="cover-demo-label">box</span></div>
+              <div class="cover-demo-box cover-demo-b"><span class="cover-demo-label">title</span></div>
+              <div class="cover-demo-box cover-demo-c"><span class="cover-demo-label">?</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="bento-card bento-wide reveal">
+          <div class="bento-visual bento-visual-shot">
+            <img src="assets/img/small_grid_title_cover.jpg" alt="PJ64+ grid view using title screen cover art" loading="lazy" decoding="async">
+          </div>
+          <div class="bento-body">
+            <p class="card-tag">Comfort</p>
+            <h3 class="bento-title">A dark interface that stays out of the way.</h3>
+            <p class="bento-text">One palette from the menu bar to the settings pages. The Play typeface, teal accents, sensible window behavior and a shell that hands you back to the library when you stop playing.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS ==================== -->
+    <section class="section section-soft" id="get-started">
+      <div class="wrap">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Get started</p>
+            <h2 class="section-title">Up and running in <span class="text-teal">a minute.</span></h2>
+          </div>
+          <p class="section-lead">No accounts, no launcher, no setup wizard maze.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step reveal">
+            <div class="step-num">01</div>
+            <h3 class="step-title">Download</h3>
+            <p class="step-text">Grab the installer or the portable ZIP. Both include the emulator, plugins, cheats and language files.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">02</div>
+            <h3 class="step-title">Point to your ROMs</h3>
+            <p class="step-text">Choose <strong>File &rsaquo; Choose ROM Directory</strong> and select your folder. PJ64+ scans it and builds your library.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">03</div>
+            <h3 class="step-title">Play</h3>
+            <p class="step-text">Pick a cover, press <kbd>Enter</kbd>, and you&rsquo;re in. Your play time, favorites and recents are tracked automatically.</p>
+          </article>
+        </div>
+
+        <p class="steps-note reveal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-2px"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          Optional: drop your own cover PNGs into <code>Config\Covers\box_covers</code> or <code>title_covers</code>.
+        </p>
+      </div>
+    </section>
+    <!-- ==================== DOWNLOAD ==================== -->
+    <section class="section wrap" id="download">
+      <div class="download-card reveal">
+        <div class="download-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Download</p>
+          <h2 class="section-title">Ready when you are.</h2>
+          <p class="section-lead">PJ64+ v3.5.1 is free, open source and built for Windows. Pick the package that fits.</p>
+
+          <div class="download-actions">
+            <a class="btn btn-primary" href="about:blank" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v2h14v-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Download latest
+            </a>
+            <a class="btn btn-ghost" href="about:blank" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 4v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6a5.1 5.1 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.5S17.6.5 15 2.3a12.8 12.8 0 0 0-6 0C6.4.5 5.3.8 5.3.8a4.8 4.8 0 0 0-.1 3.5A5.1 5.1 0 0 0 3.8 7.9c0 5.1 3.1 6.3 6.1 6.6a3.4 3.4 0 0 0-.9 2.6V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              View on GitHub
+            </a>
+          </div>
+
+          <p class="download-note">No ROMs or cover art are bundled. You provide your own dumps and cover images.</p>
+        </div>
+
+        <div class="download-options">
+          <div class="download-option">
+            <div class="download-option-top">
+              <span class="download-option-name">Installer</span>
+              <span class="download-option-tag">.exe</span>
+            </div>
+            <p class="download-option-file">Setup_PJ64Plus_v3.5.1.exe</p>
+            <p class="download-option-desc">Installs to <code>Program Files (x86)\PJ64Plus</code>. Includes emulator, plugins, languages, cheats and enhancements.</p>
+          </div>
+          <div class="download-option">
+            <div class="download-option-top">
+              <span class="download-option-name">Portable</span>
+              <span class="download-option-tag">.zip</span>
+            </div>
+            <p class="download-option-file">PJ64Plus-Win32_v3.5.1.zip</p>
+            <p class="download-option-desc">Unpack anywhere and run <code>PJ64Plus.exe</code>. Settings, saves and logs stay inside the folder.</p>
+          </div>
+          <div class="download-requirements">
+            <span class="req"><span class="req-k">OS</span> Windows 10 / 11 (64-bit)</span>
+            <span class="req"><span class="req-k">Build</span> 32-bit &middot; large-address-aware</span>
+            <span class="req"><span class="req-k">GPU</span> OpenGL 3.3 capable</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section section-soft" id="faq">
+      <div class="wrap faq-layout">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Good to know</p>
+          <h2 class="section-title">A few honest answers.</h2>
+          <p class="section-lead">The short version, without the marketing fog.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary class="faq-q">Is PJ64+ the same as Project64?</summary>
+            <div class="faq-a"><p>It&rsquo;s an independent fork of Project64 3.0.1. The emulation core, plugins, saves and settings format come from Project64, but PJ64+ replaces the front end with a new cover-art library shell. It is not affiliated with or endorsed by the Project64 team.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary class="faq-q">Does it come with games or cover art?</summary>
+            <div class="faq-a"><p>No. PJ64+ does not bundle ROMs or cover images. You provide your own game dumps and can add your own PNG box or title art in <code>Config\Covers\box_covers</code> and <code>Config\Covers\title_covers</code>.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary class="faq-q">Will it mess up my existing Project64 setup?</summary>
+            <div class="faq-a"><p>No. PJ64+ uses its own installer identity and folder. It can sit next to an existing Project64 installation. The configuration and save formats are compatible, but PJ64+ keeps its own config by default.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary class="faq-q">Which plugins does it ship with?</summary>
+            <div class="faq-a"><p>GLideN64 is the default graphics plugin. Project64-Video, Jabo&rsquo;s Direct3D8, Project64-Audio, Jabo&rsquo;s DirectSound, Project64-Input, NRage and RSP 1.7 are also included.</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary class="faq-q">Is it free?</summary>
+            <div class="faq-a"><p>Yes. PJ64+ is free and open source, released under the GNU General Public License v2. The source code is on GitHub.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/pj64plus.png" alt="PJ64+" class="footer-logo" width="140" height="35" loading="lazy">
+        <p class="footer-tagline">A cover-art shell for the Nintendo 64 games you already love.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-head">Project</p>
+          <ul>
+            <li><a href="about:blank" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="about:blank" target="_blank" rel="noopener">Releases</a></li>
+            <li><a href="about:blank" target="_blank" rel="noopener">Issues</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-head">Community</p>
+          <ul>
+		    <li><a href="about:blank" target="_blank" rel="noopener">PJ64+ Fluxer</a></li>
+            <li><a href="https://www.pj64-emu.com/" target="_blank" rel="noopener">Project64</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-head">Legal</p>
+          <ul>
+            <li><a href="about:blank" target="_blank" rel="noopener">GPL-2.0 license</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>PJ64+ is an independent fork and is not affiliated with or endorsed by the Project64 team.</p>
+      <p class="footer-copy">&copy; <span id="year"></span> PJ64+. Made with care for the N64.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m0 0-5 5m5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
